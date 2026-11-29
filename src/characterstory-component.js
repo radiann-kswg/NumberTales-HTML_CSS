@@ -101,8 +101,6 @@ const characterStoryAbout01Component = {
 				<a href="/character-stories/character93-story/episode1.html">小説版第１話</a><br />
 				<a href="/character-stories/character93-story/episode2.html">小説版第２話</a><br />
 				<a href="/character-stories/character93-story/episode3.html">小説版第３話</a></p>
-				<h3 class="h3-wide">サウンドノベル版</h3><p>
-				<a href="character93-story/soundnovel.html">サウンドノベル版第１話まで</a></p>
 			</div></slot>
 		</div>
 		<slot name="imagelink"></slot>
@@ -120,46 +118,14 @@ const characterStoryPage = {
 				<slot name="contents"><p><span class="p-bold">Comming Soon...</span></p></slot>
 			</div>
 			<slot name="info">
-				<h3 class="h3-wide">サウンドノベル版</h3><p>
-				<a class="a-commingsoon">Comming Soon...</a></p>
 				<a class="a-link" href="../character93-story.html">「93(クミ)編」トップに戻る</a>
 			</slot>
 		</div>
 		<slot name="imagelink"></slot>
 		<slot></slot></div>`,
 };
-const characterStorySoundNovelPage = {
-	components: {
-		"characterstory-page-comp": characterStoryPage,
-	},
-	props: {
-		indexUrl: {
-			type: String,
-			required: true,
-		},
-	},
-	template: `<div class="page0" style="margin-bottom: 20px;">
-		<div class="page1" style="margin: 0 25px;">
-		<iframe v-bind:src="contentUrl" frameborder="0" scrolling="no" width="960" height="640" class="contents-iframe"></iframe></div>
-		<div class="page2">
-			<slot name="info">
-				<h3 class>小説版(当サイト)</h3><p>
-				<a class="a-commingsoon">Comming Soon...</a></p>
-				<a class="a-link" href="/character-stories/character93-story.html">「93(クミ)編」トップに戻る</a>
-			</slot>
-		</div>
-		<slot name="imagelink"></slot>
-		<slot></slot></div>`,
-	data() {
-		return {
-			contentUrl: this.indexUrl,
-		};
-	},
-};
-
 Vue.createApp({
 	components: {
-		"characterstory-soundnovelpage-comp": characterStorySoundNovelPage,
 		"characterstory-page-comp": characterStoryPage,
 		"characterstory-about-01-comp": characterStoryAbout01Component,
 		"characterstory-about-02-comp": characterStoryAbout02Component,

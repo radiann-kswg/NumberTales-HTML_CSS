@@ -124,22 +124,6 @@ iframe.news-iframe {
     width: 80%;
   }
 }
-iframe.contents-iframe {
-  display: inline-block;
-  text-align: center;
-  margin: 0 20px;
-  box-shadow: 7px 7px 5px slategrey;
-  vertical-align: top;
-  box-sizing: border-box;
-  border-radius: 16px;
-}
-@media screen and (max-width: 800px) {
-  iframe.contents-iframe {
-    display: block;
-    width: 85%;
-    margin: 0 auto 20px auto;
-  }
-}
 
 ul li {
   list-style: none;
