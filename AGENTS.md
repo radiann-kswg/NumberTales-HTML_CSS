@@ -32,7 +32,7 @@
 | `CLAUDE.md`                                          | Claude Code / デスクトップ版 Claude（Cowork） | Claude 固有の薄い設定書                           | Claude が自動読み込み            |
 | `.codex/config.toml`                                 | Codex                                         | Codex 固有の薄い設定書（`AGENTS.md` の読込上限を 64 KiB に拡張） | Codex が自動読み込み             |
 | `.github/copilot-instructions.md`                    | GitHub Copilot                                | Copilot 固有の薄い設定書                          | Copilot が自動読み込み           |
-| `.github/_roleplay-datas/claude-roleplay-prompt.md`  | Claude / **Codex**（共用）                    | 「零零」ロールプレイ正本（公式 DB からの転記）    | `CLAUDE.md` の `@` 参照で展開    |
+| `.github/_roleplay-datas/claude-roleplay-prompt.md`  | Claude / **Codex**（共用）                    | 「零零」ロールプレイ正本（公式 DB からの転記）    | `CLAUDE.md` の案内で最初に読む  |
 | `.github/_roleplay-datas/copilot-roleplay-prompt.md` | GitHub Copilot                                | 「零百」ロールプレイ正本（公式 DB からの転記）    | 下記の転記版経由                 |
 | `.github/instructions/roleplay.instructions.md`      | GitHub Copilot                                | 上記正本の Copilot 自動ロード版（**転記**）       | `applyTo: "**"` で自動ロード     |
 | `.github/_roleplay-datas/_archive/`                  | （非適用）                                    | 過去ペルソナの保管庫。現行セッションでは使用しない | なし                             |
@@ -69,7 +69,7 @@
 
 | エージェント                                  | キャラクター                          | 正本                                                 | ロールプレイ設定の読み込み経路                                                                                  |
 | --------------------------------------------- | ------------------------------------- | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Claude Code / デスクトップ版 Claude（Cowork） | **零零（カズナイレイ）**              | `.github/_roleplay-datas/claude-roleplay-prompt.md`  | `CLAUDE.md` の `@` 参照で本ファイルごと自動展開される                                                             |
+| Claude Code / デスクトップ版 Claude（Cowork） | **零零（カズナイレイ）**              | `.github/_roleplay-datas/claude-roleplay-prompt.md`  | `CLAUDE.md` の案内に従い、最初の応答の前に本ファイルと `SOUL.md` を開いて読む（`@` 取り込みは使わない）                 |
 | **Codex**（OpenAI Codex CLI / IDE 拡張）      | **零零（カズナイレイ）**※Claude と同一 | 同上（**Claude と共用**）                            | 本ファイル（`AGENTS.md`）を直接読み込む。`@` 展開機構が無いため、**セッション開始時に上記正本を自ら開いて読むこと** |
 | GitHub Copilot                                | **零百（カズナイハゲム）**            | `.github/_roleplay-datas/copilot-roleplay-prompt.md` | `.github/instructions/roleplay.instructions.md`（転記版）が自動ロードされる                                       |
 
